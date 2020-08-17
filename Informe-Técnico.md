@@ -242,3 +242,24 @@ Para esta consulta se utilizo el método `.groupBy()` para agrupar los datos por
 
 ## Sumatoria total de ingreso laboral por cada provincia
 Para la segunda consulta
+
+## Estado civil distribuido por genero
+En la septima consulta se decidio mostrar el estado civil de los hombres y mujeres que participaron en la encuesta.
+```scala
+display(dataD.groupBy("genero").pivot("estado_civil").count)
+```
+En primer lugar se utilizo `.groupBy()` para agrupar todos los datos por el genero para luego utilizar `.pivot()` y agruparlos nuevamente, pero, esta vez por el estado civil. Por último, se utiliza ´.count()´ para contar cada uno de los datos obtenidos.
+
+## Estado civil distrivuido por provincias
+Para la octava consulta se obtuvo el conteo del estado civil de cada una de las provincias del Ecuador.
+```scala
+display(dataD.groupBy("provincia").pivot("estado_civil").count.sort(asc("provincia")))
+```
+Se utilizó `.groupBy()` para agrupar cada uno de los datos por provincia, luego se utilizó `.pivot()` para agrupar los datos una vez mas pero esta vez por el estado civil de las personas, se cuenta los datos y se utiliza `.sort()` para ordenar los datos por provincia.
+
+## Nivel de ingresos por estado civil en la provincia de loja
+En la última consulta se obtuvo el promedio de ingresos por cada categoria de estado civil, pero solamente de los datos de Loja.
+```scala
+display(dataD.filter("provincia = 11").groupBy("estado_civil").avg("ingreso_laboral").sort(desc("avg(ingreso_laboral)")))
+```
+En primer lugar se utiliza `.filter()` para obtener los datos, solamente de las personas de Loja, luego se utiliza `.gropuBy()` para agrupar los datos por estado civil, luego se utiliza `.avg()` para obtener el promedio de ingresos para finalmente utilizar `.sort()` para ordenar los datos obtenidos.
