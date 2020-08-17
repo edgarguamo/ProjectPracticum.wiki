@@ -1,4 +1,4 @@
-<h1 div align="center">Reporte General</h1>
+<h1 div align="center">Informe General</h1>
 
 <h2>Presentación</h2>
 <p div align="justify">
