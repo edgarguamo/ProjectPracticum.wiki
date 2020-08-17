@@ -258,7 +258,13 @@ display(dataD.groupBy("nivel_de_instruccion").pivot("etnia").count())
 Como la consulta anterior esta comienza con un `.groupBy()` con el fin de agrupar la información según los diferentes niveles de instrucción registrados. Seguidadmente, se realiza un pivote con `.pivot()` para poder dividir los datos por etnia, finalemente se emplea el método `.count() ` para que así solo cuente el número de registros.
 
 ## Etnia distribuida por genero y nivel de instrucción
-Siguiendo con el hilo de la investigación, la sexta consulta se enfoca en conocer la distribución de género por cada 
+Siguiendo con el hilo de la investigación, la sexta consulta se enfoca en conocer la distribución de género por cada etnia según su nivel de instrucción 
+
+```scala
+display(dataD.groupBy("genero", "anio").pivot("etnia").count().sort($"anio"))
+```
+El codigo comienza con un `.groupBy()`, para poder agrupar la información según género y anio, de esta manera se generará un total de 8 grupos (el producto de del número de valores únicos de las dos columnas). Luego, se realiza un pivote con `.pivot()` para distribuir la información de los grupos previamente realizados por la columna etnia. Seguidamente se emplea `.count()` para que solo cuente los registros. Finalmente se realiza un `.sort()` con la finalidad de organizar la información por la columna anio 
+ 
 ## Estado civil distribuido por genero
 En la septima consulta se decidio mostrar el estado civil de los hombres y mujeres que participaron en la encuesta.
 ```scala
