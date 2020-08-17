@@ -244,7 +244,11 @@ Para esta consulta se utilizo el método `.groupBy()` para agrupar los datos por
 Para la segunda consulta
 
 ## Etnia que genera más ingresos a través de los años 
-Para el desarrollo de la cuarta consulta se necesito realizar la siguiente consutla 
+Para el desarrollo de la cuarta consulta se necesito realizar la siguiente linea de código 
+```scala
+display(dataD.groupBy("etnia").pivot("anio").sum("ingreso_laboral"))
+```
+Esta consulta inicia con un `.groupBy()` para poder agrupar la información en las diferentes etnias registradas, posteriormente se realiza un pivote con el comando `.pivot()` para así comparar la infirmación con la columna anio, finalmente se suma los datos adjuntados en la columna `ingreso_laboral` mediante la operación `.sum()`.
 
 
 
