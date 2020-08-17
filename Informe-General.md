@@ -32,10 +32,15 @@ La información que se verá a continuación fue obtenida de la página www.ecua
 
 <h3> Consulta 4: Etnia que genera más ingresos a través de los años </h3>
 
-![](https://github.com/edgarguamo/ProjectPracticum/blob/master/ImagesWiki/consulta4Prac.PNG)
+<div align="center">
+<img src ="https://github.com/edgarguamo/ProjectPracticum/blob/master/ImagesWiki/consulta4Prac.PNG">
+</div>
 
 <p div align="justify">
-Para tener un panorama más financiero del dataset se decidió realizar una consulta que reflejara el nivel de ingresos que generaba cada etnia. Como resultado se muestra que la etnia mestiza es, por mucho, la primera en esta investigación. si revisamos consultas anteriores nos daremos cuenta que esto se debe al número de personas que se siente representas en este grupo. Así mismo, pasa con el resto de etnias, pero ¿Solo el número es el único influyente? La respuesta es no, otro factor investigable afecta esto y es el nivel académico que posee cada individuo. Por lo que se vio conserniente investigar este apartado.
+Para tener un panorama más financiero del dataset se decidió realizar una consulta que reflejara el nivel de ingresos que generaba cada etnia. Como resultado se muestra que la etnia mestiza es, por mucho, la primera en esta investigación. si revisamos consultas anteriores nos daremos cuenta que esto se debe al número de personas que se siente representas en este grupo. Así mismo, pasa con el resto de etnias, pero ¿Solo el número es el único influyente? La respuesta es no, otro factor investigable afecta esto y es el nivel académico que posee cada individuo. Por lo que se vio concerniente investigar este apartado.
 
 <h3> Consulta 5: Etnia distribuida por nivel de instrucción </h3>
-Con esta consulta se busca conocer que tan influyente es el nivel de instrucción con relación a la anterior consulta. El resultado generado 
+
+![](https://github.com/edgarguamo/ProjectPracticum/blob/master/ImagesWiki/consulta5Prac.PNG)
+
+Con esta consulta se busca conocer que tan influyente es el nivel de instrucción con relación a la anterior consulta. El resultado generado mostró que datos parecidos para todas las etnia ya que todas tienen una misma tendencia de crecimiento y decrecimiento, diferenciando unicamente a estos por la cantidad de individuos que conforma cada grupo, eso si, cabe recalcar que la etnia mestizos tiene un mayor crecimiento en la educación secundaria si se le compara al resto. 
