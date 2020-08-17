@@ -29,8 +29,13 @@ Uno de los objetivos de la asignatura Practicum 1.2 es el conglomerar los conoci
 La información que se verá a continuación fue obtenida de la página www.ecuadorencifras.gob.ec, el cual recopila información concerniente al entorno social, económico y distributivo en el país. Esta tiene como temática principal el estado de empleo y subempleo durante los años 2015 a 2019, el cual está distribuido en grupos de ocupación y ramas de actividades. Además, presenta la localización de donde se hizo (provincia y cantón), rasgos generales del individuo, como son la etnia, género y estado civil.</p>
  
 <h2>Desarrollo </h2>
+
+<h3> Consulta 4: Etnia que genera más ingresos a través de los años </h3>
+
+![](https://github.com/edgarguamo/ProjectPracticum/blob/master/ImagesWiki/consulta4Prac.PNG)
+
 <p div align="justify">
-<b> Consulta 4 </b>
+Para tener un panorama más financiero del dataset se decidió realizar una consulta que reflejara el nivel de ingresos que generaba cada etnia. Como resultado se muestra que la etnia mestiza es, por mucho, la primera en esta investigación. si revisamos consultas anteriores nos daremos cuenta que esto se debe al número de personas que se siente representas en este grupo. Así mismo, pasa con el resto de etnias, pero ¿Solo el número es el único influyente? La respuesta es no, otro factor investigable afecta esto y es el nivel académico que posee cada individuo. Por lo que se vio conserniente investigar este apartado.
 
-</p>
-
+<h3> Consulta 5: Etnia distribuida por nivel de instrucción </h3>
+Con esta consulta se busca conocer que tan influyente es el nivel de instrucción con relación a la anterior consulta. El resultado generado 
