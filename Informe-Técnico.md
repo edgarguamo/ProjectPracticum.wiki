@@ -248,10 +248,17 @@ Para el desarrollo de la cuarta consulta se necesito realizar la siguiente linea
 ```scala
 display(dataD.groupBy("etnia").pivot("anio").sum("ingreso_laboral"))
 ```
-Esta consulta inicia con un `.groupBy()` para poder agrupar la información en las diferentes etnias registradas, posteriormente se realiza un pivote con el comando `.pivot()` para así comparar la infirmación con la columna anio, finalmente se suma los datos adjuntados en la columna `ingreso_laboral` mediante la operación `.sum()`.
+Esta consulta inicia con un `.groupBy()` para poder agrupar la información en las diferentes etnias registradas, posteriormente se realiza un pivote con el comando `.pivot()` para así comparar la información con la columna año, finalmente se suma los datos adjuntados en la columna `ingreso_laboral` mediante la operación `.sum()`.
 
+## Etnia distribuida por nivel de instrucción
+Seguidamente se realizo esta quinta consulta para comprobar el nivel de efecto que tiene la columna `nivel_de_instruccion` en la anterior consulta
+```Scala
+display(dataD.groupBy("nivel_de_instruccion").pivot("etnia").count())
+```
+Como la consulta anterior esta comienza con un `.groupBy()` con el fin de agrupar la información según los diferentes niveles de instrucción registrados. Seguidadmente, se realiza un pivote con `.pivot()` para poder dividir los datos por etnia, finalemente se emplea el método `.count() ` para que así solo cuente el número de registros.
 
-
+## Etnia distribuida por genero y nivel de instrucción
+Siguiendo con el hilo de la investigación, la sexta consulta se enfoca en conocer la distribución de género por cada 
 ## Estado civil distribuido por genero
 En la septima consulta se decidio mostrar el estado civil de los hombres y mujeres que participaron en la encuesta.
 ```scala
