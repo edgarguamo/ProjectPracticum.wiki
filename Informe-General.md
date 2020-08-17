@@ -44,3 +44,11 @@ Para tener un panorama más financiero del dataset se decidió realizar una cons
 ![](https://github.com/edgarguamo/ProjectPracticum/blob/master/ImagesWiki/consulta5Prac.PNG)
 
 Con esta consulta se busca conocer que tan influyente es el nivel de instrucción con relación a la anterior consulta. El resultado generado mostró que datos parecidos para todas las etnia ya que todas tienen una misma tendencia de crecimiento y decrecimiento, diferenciando unicamente a estos por la cantidad de individuos que conforma cada grupo, eso si, cabe recalcar que la etnia mestizos tiene un mayor crecimiento en la educación secundaria si se le compara al resto. 
+
+<h3> Consulta 6: Etnia distribuida por genero y nivel de instrucción </h3>
+
+<div align="center">
+<img src ="https://github.com/edgarguamo/ProjectPracticum/blob/master/ImagesWiki/consulta6Prac.PNG">
+</div>
+
+Con la información previamente administrada se vio pertinente ver la distribución de los géneros, el resultado obtenido mostró una predominancia del sexo masculino en todos niveles de instrucción, lo que da a entender que aun existe una persistencia en lo que se refiere a los estándares educativos entre el hombre y la mujer. Por otro lado, cabe destacar que los niveles de personas analfabetas son considerables y que el grupo de alfabetización son por mucho más pequeñas, lo que nos da la certeza de que los procesos de alfabetización que ha generado el estado a través de los años han tenido un impacto, pero que aun esta muy lejos de llegar a erradicar el analfabetismo. 
