@@ -243,6 +243,11 @@ Para esta consulta se utilizo el método `.groupBy()` para agrupar los datos por
 ## Sumatoria total de ingreso laboral por cada provincia
 Para la segunda consulta
 
+## Etnia que genera más ingresos a través de los años 
+Para el desarrollo de la cuarta consulta se necesito realizar la siguiente consutla 
+
+
+
 ## Estado civil distribuido por genero
 En la septima consulta se decidio mostrar el estado civil de los hombres y mujeres que participaron en la encuesta.
 ```scala
