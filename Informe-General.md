@@ -52,3 +52,30 @@ Con esta consulta se busca conocer que tan influyente es el nivel de instrucció
 </div>
 
 Con la información previamente administrada se vio pertinente ver la distribución de los géneros, el resultado obtenido mostró una predominancia del sexo masculino en todos niveles de instrucción, lo que da a entender que aun existe una persistencia en lo que se refiere a los estándares educativos entre el hombre y la mujer. Por otro lado, cabe destacar que los niveles de personas analfabetas son considerables y que el grupo de alfabetización son por mucho más pequeñas, lo que nos da la certeza de que los procesos de alfabetización que ha generado el estado a través de los años han tenido un impacto, pero que aun esta muy lejos de llegar a erradicar el analfabetismo. 
+
+<h3> Consulta 7: Estado civil distribuido por genero </h3>
+
+<div align="center">
+
+![consulta7](https://github.com/edgarguamo/ProjectPracticum/blob/master/ImagesWiki/consulta7Prac.PNG)
+</div>
+
+Con la septima consulta se obtuvo el número de personas tanto hombres y mujeres que pertenecen a cada una de las categorías existentes en estado civil, la tabla resultante muestra que la mayoria de tanto hombres como mujeres estan casados, en segundo lugar están las personas solteras y en tercer lugar se encuentran en unión libre. Lo más recalcable es que a pesar de que en las categorías separado, viudo y divorciado existen más mujeres que hombres y en el resto de categorías con más datos existen más hombres que mujeres.
+
+<h3> Consulta 8: Estado civil distrivuido por provincias </h3>
+
+<div align="center">
+
+![consulta8](https://github.com/edgarguamo/ProjectPracticum/blob/master/ImagesWiki/consulta8Prac.PNG)
+</div>
+
+En la octava consulta se opto por obtener el número de personas en cada provincia que se encuentran en cada una de las categorías de estado civil, lo que se puede apreciar en la tabla es que en casi todas las provincias la mayoría de personas están casadas y en segundo lugar están solteras, pero existen otras provincias en las que la categoría con más personas es unión libre.
+
+<h3> Consulta 9: Nivel de ingresos por estado civil en la provincia de loja </h3>
+
+<div align="center">
+
+![consulta9](https://github.com/edgarguamo/ProjectPracticum/blob/master/ImagesWiki/consulta9Prac.PNG)
+</div>
+
+Por último, se obtuvo el promedio del nivel de ingresos de cada categoría de estado civil de las personas que viven en Loja. En la tabla resultante se puede apreciar que las personas casadas tienen en promedio un sueldo mayor al resto de categorías, seguido por las personas divoriciadas. Esto puede ser debido a que las personas casadas suelen ser personas que ya se establecen y buscan un trabajo con una paga mayor, al tener que mantener una familia y las personas divorciadas de la misma forma pueden conservar el mismo trabajo el cual tenian cuando estaban casadas por lo que el sueldo promedio de estos es casi el mismo que el sueldo promedio de las personas casadas.
