@@ -5,5 +5,6 @@ Una de las partes fundamentales para el desarrollo de este proyecto es la implem
 </p>
 <h3> Diseño Relacional</h3>
 <p div align = 'justify'>
-El primer pas que se opto fue la creación de un diseño relacinal, para esto se procedió a normalizar la información para obtener tablas y relaciones de tercer orden, ya que, debido a los conocimientos adquiridos en la materia de "Bases de Datos Avanzada" a partir de este orden la probabilidad de 
+El primer paso que se opto fue la creación de un diseño relacional, para esto se procedió a normalizar la información para obtener tablas y relaciones de tercer orden, ya que, debido a los conocimientos adquiridos en la materia de "Bases de Datos Avanzada" a partir de este orden la probabilidad de que exista la necesidad de crear tablas extra o malinterpretar relaciones es menor. Como resultado se obtuvo el siguiente diseño:
 </p>
+
