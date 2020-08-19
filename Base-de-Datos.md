@@ -9,19 +9,23 @@ El primer paso que se opto fue la creación de un diseño relacional, para esto 
 </p>
 
 <div align="center">
-<img src ="https://github.com/edgarguamo/ProjectPracticum/blob/master/MySQL/modeloRelacional.PNG">
+<img src ="https://github.com/edgarguamo/ProjectPracticum/blob/master/MySQL/modeloRelacional.PNG" width= 70%>
 </div>
 
 <p align = "justify">
 Una vez desarrollado el diseño Entidad-Relación se continuo con la construcción del modelo lógico, durante este no se vio la necesidad de crear tablas intermedias, ya que, como se puede observar la imagen anterior toda la información esta conectada a una sola entidad el cuál es persona, además de, que todas las relaciones existentes es se una a muchas (1:m). 
 </p>
 
+<div align="center">
+<img src ="https://github.com/edgarguamo/ProjectPracticum/blob/master/ImagesWiki/Dise%C3%B1oLogico.png" width= 70%>
+</div>
+
 <p align = "justify">
 Antes de poder realizar el modelo físico se vio necesario alterar la información de la tabla general inicial al igual que agregar más tablas esto con el fin de que la distribución de información sea exacta a las planteadas en el modelo anterior, además, se aprovecho para generar la estructura de inserción de información empleando la misma herramienta Excel.
 </p>
 
 <div align="center">
-<img src ="https://github.com/edgarguamo/ProjectPracticum/blob/master/MySQL/DatosEnExcel.png">
+<img src ="https://github.com/edgarguamo/ProjectPracticum/blob/master/MySQL/DatosEnExcel.png" width= 70%>
 </div>
 
 <p align = "justify">
@@ -29,9 +33,18 @@ Posteriormente se genero la estructura de las tablas empleando el lenguaje SQL y
 </p>
 
 <div align="center">
-<img src ="https://github.com/edgarguamo/ProjectPracticum/blob/master/MySQL/Script.jpg">
+<img src ="https://github.com/edgarguamo/ProjectPracticum/blob/master/MySQL/Script.jpg" width= 70%>
 </div>
 
 <p align = "justify">
-La carga de la información duro unos 20 minutos (promedio entre los tres computadores) y para comprobar que la información fue ingresada correctamente se realizo la siguiente consulta 
+La carga de la información duro unos 50 minutos (promedio entre los tres computadores) y para comprobar que la información fue ingresada correctamente se realizo la siguiente consulta 
 </p>
+
+<div align="center">
+<img src ="https://github.com/edgarguamo/ProjectPracticum/blob/master/MySQL/BaseMySQL.jpg" width= 70%>
+</div>
+
+<p align = "justify">
+Como se pudo comprobar la información de la tabla fue ingresada correctamente y se puede realizar consultas en ella. Como dato a destacar durante el proceso de testeo los IDE empleados sufrieron varias congelaciones o retrasos al momento de realizar las consultas por lo que se pudo apreciar el alcance que tienen este tipo de base de datos. 
+</p>
+
