@@ -29,7 +29,7 @@ Antes de poder realizar el modelo físico se vio necesario alterar la informaci�
 </div>
 
 <p align = "justify">
-Posteriormente se genero la estructura de las tablas empleando el lenguaje SQL y la sintaxis de Mysql, en total se desarrollaron 10 tablas
+Posteriormente se genero la estructura de las tablas empleando el lenguaje SQL y la sintaxis de Mysql, en total se desarrollaron 10 tablas con sus respectivos atributos. Además para como medida extra, se generaron los respectivos `drops` los cuales realizan la eliminación de tablas, esto fue con la intención de probar el script de una manera más efectiva. 
 </p>
 
 <div align="center">
