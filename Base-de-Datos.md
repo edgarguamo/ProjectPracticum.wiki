@@ -25,4 +25,13 @@ Antes de poder realizar el modelo físico se vio necesario alterar la informaci�
 </div>
 
 <p align = "justify">
-Posteriormente se genero desarrollo la estructura de las tablas empleando el lenguaje SQL y la sintaxis de Mysql 
+Posteriormente se genero la estructura de las tablas empleando el lenguaje SQL y la sintaxis de Mysql, en total se desarrollaron 10 tablas
+</p>
+
+<div align="center">
+<img src ="https://github.com/edgarguamo/ProjectPracticum/blob/master/MySQL/Script.jpg">
+</div>
+
+<p align = "justify">
+La carga de la información duro unos 20 minutos (promedio entre los tres computadores) y para comprobar que la información fue ingresada correctamente se realizo la siguiente consulta 
+</p>
