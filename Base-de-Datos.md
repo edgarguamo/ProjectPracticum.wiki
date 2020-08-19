@@ -8,3 +8,21 @@ Una de las partes fundamentales para el desarrollo de este proyecto es la implem
 El primer paso que se opto fue la creación de un diseño relacional, para esto se procedió a normalizar la información para obtener tablas y relaciones de tercer orden, ya que, debido a los conocimientos adquiridos en la materia de "Bases de Datos Avanzada" a partir de este orden la probabilidad de que exista la necesidad de crear tablas extra o malinterpretar relaciones es menor. Como resultado se obtuvo el siguiente diseño:
 </p>
 
+<div align="center">
+<img src ="https://github.com/edgarguamo/ProjectPracticum/blob/master/MySQL/modeloRelacional.PNG">
+</div>
+
+<p align = "justify">
+Una vez desarrollado el diseño Entidad-Relación se continuo con la construcción del modelo lógico, durante este no se vio la necesidad de crear tablas intermedias, ya que, como se puede observar la imagen anterior toda la información esta conectada a una sola entidad el cuál es persona, además de, que todas las relaciones existentes es se una a muchas (1:m). 
+</p>
+
+<p align = "justify">
+Antes de poder realizar el modelo físico se vio necesario alterar la información de la tabla general inicial al igual que agregar más tablas esto con el fin de que la distribución de información sea exacta a las planteadas en el modelo anterior, además, se aprovecho para generar la estructura de inserción de información empleando la misma herramienta Excel.
+</p>
+
+<div align="center">
+<img src ="https://github.com/edgarguamo/ProjectPracticum/blob/master/MySQL/DatosEnExcel.png">
+</div>
+
+<p align = "justify">
+Posteriormente se genero desarrollo la estructura de las tablas empleando el lenguaje SQL y la sintaxis de Mysql 
