@@ -33,24 +33,24 @@ La información que se verá a continuación fue obtenida de la página www.ecua
 <h3> Consulta 1: Promedio del ingreso laboral por cada provincia </h3>
 
 <div align="center">
-<img src ="https://github.com/edgarguamo/ProjectPracticum/blob/master/ImagesWiki/consulta1Prac.PNG">
+<img src ="https://github.com/edgarguamo/ProjectPracticum/blob/master/ImagesWiki/consulta1Prac.png">
 </div>
 
-En esta primera consulta se muestran los resultados de los promedios de los encuestados según la provincia a la cual pertenecían. Como podemos observar en el gráfico estadístico la provincia con el promedio de ingreso laboral más alto es ..., en el segundo lugar se encuentra la provincia de ... y en tercer puesto .... 
+En esta primera consulta se muestran los resultados de los promedios de los encuestados según la provincia a la cual pertenecían. Como podemos observar en el gráfico estadístico la provincia con el promedio de ingreso laboral más alto es Galápagos, en el segundo lugar se encuentra la provincia de Pichincha y en tercer puesto Tungurahua. Es interesante que la provincia de galápagos tenga un promedio tan alto que comparado con el segundo puesto es casi el doble.
 
 
 <h3> Consulta 2: Sumatoria total del ingreso laboral por cada provincia </h3>
 
 <div align="center">
-<img src ="https://github.com/edgarguamo/ProjectPracticum/blob/master/ImagesWiki/consulta2Prac.PNG">
+<img src ="https://github.com/edgarguamo/ProjectPracticum/blob/master/ImagesWiki/consulta2Prac.png">
 </div>
 
-Para la segunda consulta, se obtuvo el resultado de una sumatoria total por parte del ingreso laboral de las personas encuestadas agrupadas según su provincia. Gracias a esta consulta y a su respectiva gráfica, se puede observar que la provincia de ... tiene la mayor cantidad de ingreso laboral, lo cual puede ser debido al gran numero de habitantes que se encuentran en la misma.
+Para la segunda consulta, se obtuvo el resultado de una sumatoria total por parte del ingreso laboral de las personas encuestadas agrupadas según su provincia. Gracias a esta consulta y a su respectiva gráfica, se puede observar que la provincia de Pichincha tiene la mayor cantidad de ingreso laboral, lo cual puede ser debido al gran numero de habitantes que se encuentran en la misma.
 
 <h3> Consulta 3: Distribución de etnias </h3>
 
 <div align="center">
-<img src ="https://github.com/edgarguamo/ProjectPracticum/blob/master/ImagesWiki/consulta3Prac.PNG">
+<img src ="https://github.com/edgarguamo/ProjectPracticum/blob/master/ImagesWiki/consulta3Prac.png">
 </div>
 
 Para la tercera consulta, se solicitaba el porcentaje de las etnias de todo el ecuador.Estos resultados nos servirían de guía para las siguientes consultas, que fueron realizadas de manera mas profunda de acuerdo a los resultados obtenidos que se pueden observar en la gráfica.
