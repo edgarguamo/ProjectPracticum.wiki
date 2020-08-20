@@ -241,7 +241,25 @@ Para esta consulta se utilizo el método `.groupBy()` para agrupar los datos por
 * Agg: Con el método `.agg()` se le puede agregar o aplicar una función o método a otra, por ejemplo, en el código utilizado para la consulta uno se utiliza `.agg()` para poder aplicar el método `.alias()` a el método `.count()`.
 
 ## Sumatoria total de ingreso laboral por cada provincia
-Para la segunda consulta
+La segunda consulta se planteó de manera similar a la anterior pero a diferencia de calcular el promedio se necesitaba la sumatoria total por lo cual primero se agrupó las provincias con el método `.groupBy()` y luego se utilizó la función `.sum()` para obtener los resultados solicitados.
+
+```scala
+display(dataD.groupBy("provincia").sum("ingreso_laboral"))
+```
+
+## Distribución de etnias
+Para la tercera consulta se solicitaba el porcentaje de cada una de las etnias del Ecuador, por lo que se separo la data según la etnia con el método `.where()`, para después contar el número de personas encuestadas pertenecientes a esa etnia especificada en el where. Finalmente el resultado obtenido se dividió por el total de encuestados y se multiplicó por 100 para obtener el porcentaje de cada una de las etnias.
+
+```scala
+val pIndigena = (dataD.where($"etnia" === "1 - Indígena").count / dataD.count.toDouble)*100
+val pAfroecuatoriano = (dataD.where($"etnia" === "2 - Afroecuatoriano").count / dataD.count.toDouble)*100
+val pNegro = (dataD.where($"etnia" === "3 - Negro").count / dataD.count.toDouble)*100
+val pMulato = (dataD.where($"etnia" === "4 - Mulato").count / dataD.count.toDouble)*100
+val pMontubio = (dataD.where($"etnia" === "5 - Montubio").count / dataD.count.toDouble)*100
+val pMestizo = (dataD.where($"etnia" === "6 - Mestizo").count / dataD.count.toDouble)*100
+val pBlanco = (dataD.where($"etnia" === "7 - Blanco").count / dataD.count.toDouble)*100
+val pOtro = (dataD.where($"etnia" === "8 - Otro").count / dataD.count.toDouble)*100
+```
 
 ## Etnia que genera más ingresos a través de los años 
 Para el desarrollo de la cuarta consulta se necesito realizar la siguiente linea de código 
